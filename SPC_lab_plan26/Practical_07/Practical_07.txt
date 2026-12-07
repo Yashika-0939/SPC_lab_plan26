@@ -1,0 +1,20 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 7
+==========================================================
+
+AIM:
+Implement a program to perform arithmetic, relational, logical, assignment,
+increment/decrement, and bitwise operations. Display results clearly.
+
+CONCEPTS USED:
+1. Arithmetic operators: +, -, *, / and %
+2. Relational operators: <, >, <=, >=, == and !=
+3. Logical operators: &&, || and !
+4. Assignment operators: =, +=, -=, *= and /=
+5. Increment and decrement: ++ and --
+6. Bitwise operators: &, |, ^, << and >>
+7. Boolean-style results and operator evaluation
+
+RESULT:
+The program displays the result of each operator group using initialized
+values. Relational and logical expressions produce true/false values (commonly
+shown as 1 or 0).

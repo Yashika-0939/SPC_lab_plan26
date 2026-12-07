@@ -1,0 +1,20 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 5
+==========================================================
+
+AIM:
+Declare variables of different types (int, float, char) and constants. Assign
+values and print them. Experiment with naming conventions and scope.
+
+CONCEPTS USED:
+1. Variables and memory locations
+2. Data types: int, float and char
+3. Constants and fixed values
+4. Meaningful variable names and naming conventions
+5. Local/block scope
+6. Nested block and variable shadowing
+7. printf() format specifiers
+
+RESULT:
+The assigned name, age, marks and grade are printed. The scope demonstration
+shows that the inner block variable has its own value, while the outer
+variable retains its original value.

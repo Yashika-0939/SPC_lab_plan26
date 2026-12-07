@@ -1,0 +1,18 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 11
+==========================================================
+
+AIM:
+Create a program using while loop to print the sum of first n natural numbers.
+
+CONCEPTS USED:
+1. while loop and loop condition
+2. Initialization of counter and sum
+3. Accumulation using sum = sum + i (or +=)
+4. Increment operator i++
+5. User input and output
+6. Loop termination
+
+RESULT:
+The program repeatedly adds the counter values from 0 through n and displays
+the total. For a positive n, this gives the sum of the first n natural
+numbers.

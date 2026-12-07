@@ -1,0 +1,19 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 13
+==========================================================
+
+AIM:
+Create a program to count the digits in a number and then print the reverse of
+the number also.
+
+CONCEPTS USED:
+1. while loop
+2. Modulus (%) to extract the last digit
+3. Integer division (/) to remove the last digit
+4. Counter variable for digit counting
+5. Reverse construction: rev = rev * 10 + digit
+6. Arithmetic and assignment operations
+
+RESULT:
+The program counts the digits by repeatedly removing the last digit. It then
+rebuilds the number in reverse order and displays both the digit count and
+reversed number.

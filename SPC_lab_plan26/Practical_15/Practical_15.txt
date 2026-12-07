@@ -1,0 +1,20 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 15
+==========================================================
+
+AIM:
+Write the following programs using switch case statement: (i) To check that an
+input alphabet is vowel or consonant (ii) To check whether a number is
+positive, negative or zero.
+
+CONCEPTS USED:
+1. switch-case statement and case labels
+2. break and default
+3. Character input and alphabet validation
+4. Uppercase and lowercase vowel cases
+5. Conditional (ternary) operator used to classify a number
+6. Relational operators for positive, negative and zero checks
+
+RESULT:
+Part (i) identifies a valid alphabet as a vowel or consonant and rejects non-
+alphabetic input. Part (ii) classifies the entered integer as positive,
+negative or zero.

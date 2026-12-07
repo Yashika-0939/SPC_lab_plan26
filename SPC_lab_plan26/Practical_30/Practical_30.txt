@@ -1,0 +1,24 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 30
+==========================================================
+
+AIM:
+Write a menu-driven program to show the use of in-built string functions like
+strlen(), strcat(), strcpy(), strcmp(), strrev() etc.
+
+CONCEPTS USED:
+1. String handling and character arrays
+2. string.h header file
+3. Menu-driven program using do-while loop
+4. switch-case and break
+5. strlen() to find string length
+6. strcat() to join strings
+7. strcpy() to copy a string
+8. strcmp() to compare strings
+9. Manual character swapping to reverse a string
+10. Input/output and menu validation
+
+RESULT:
+The menu lets the user select a string operation and displays its result:
+length, concatenation, copying, comparison or reversal. The loop continues
+until the Exit option is selected. The sample reverses the string manually
+rather than calling strrev(), which is not part of standard C.

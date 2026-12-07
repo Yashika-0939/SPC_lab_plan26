@@ -1,0 +1,22 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 22
+==========================================================
+
+AIM:
+Create a program to store marks of students in an array, calculate total,
+average, and find highest/lowest marks. Also implement a 2D array for matrix
+addition.
+
+CONCEPTS USED:
+1. One-dimensional arrays for storing student marks
+2. Array indexing and traversal
+3. for loops for input and calculations
+4. Accumulator for total and average calculation
+5. Finding maximum and minimum values
+6. Two-dimensional arrays for matrices
+7. Nested loops for matrix addition
+8. Element-wise addition of corresponding matrix positions
+
+RESULT:
+The marks program displays total, average, highest and lowest marks. The
+matrix-addition part adds corresponding elements of two matrices and displays
+the resultant matrix.

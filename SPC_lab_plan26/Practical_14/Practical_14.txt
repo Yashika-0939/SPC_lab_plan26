@@ -1,0 +1,18 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 14
+==========================================================
+
+AIM:
+Implement a program to generate the Fibonacci series.
+
+CONCEPTS USED:
+1. Fibonacci sequence: each term is the sum of the previous two
+2. for loop for repeated generation
+3. Variables to store the previous two terms and next term
+4. Addition and assignment operations
+5. Increment operator
+6. printf() for displaying the series
+
+RESULT:
+The program prints the Fibonacci terms up to the entered limit/number of
+iterations, beginning with 0 and 1. Each new term is calculated by adding the
+previous two terms.

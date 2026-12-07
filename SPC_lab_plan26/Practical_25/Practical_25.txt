@@ -1,0 +1,18 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 25
+==========================================================
+
+AIM:
+Use array concept to find transpose of a Matrix.
+
+CONCEPTS USED:
+1. Two-dimensional arrays
+2. Rows and columns
+3. Nested for loops
+4. Matrix indexing
+5. Transpose rule: transpose[j][i] = a[i][j]
+6. Input and output using scanf() and printf()
+
+RESULT:
+The program exchanges the row and column positions of every matrix element and
+displays the transposed matrix. A matrix with r rows and c columns becomes a c
+× r matrix.

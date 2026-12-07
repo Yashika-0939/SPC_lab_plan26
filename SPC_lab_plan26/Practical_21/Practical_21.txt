@@ -1,0 +1,18 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 21
+==========================================================
+
+AIM:
+Experiment with auto, static, register, and extern variables.
+
+CONCEPTS USED:
+1. Storage classes in C
+2. auto: default local storage class and block scope
+3. static: retains its value between function calls
+4. register: requests fast/register storage where supported
+5. extern: refers to a global variable defined elsewhere
+6. Scope, lifetime and storage duration
+
+RESULT:
+The program displays values of auto and register variables, calls the function
+with a static variable repeatedly to show that its value is retained, and
+accesses the global variable using extern.

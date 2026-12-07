@@ -1,0 +1,19 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 8
+==========================================================
+
+AIM:
+Write a program using ternary operator to find the maximum of three numbers.
+Perform type casting between int, float, and char types.
+
+CONCEPTS USED:
+1. Conditional (ternary) operator ?:
+2. Combining conditions with logical AND (&&)
+3. Finding the greatest of three values
+4. Type casting between int, float and char
+5. Explicit casts such as (float), (int) and (char)
+6. printf() format specifiers
+
+RESULT:
+The program prints the greatest of the three entered numbers. It also displays
+converted values, demonstrating that casting changes how a value is
+interpreted or represented.

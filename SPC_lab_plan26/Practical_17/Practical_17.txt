@@ -1,0 +1,19 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 17
+==========================================================
+
+AIM:
+Write a program to print the following pattern: a multiplication table
+arranged in six rows and six columns, where each element is the product of its
+row and column numbers (1 to 6).
+
+CONCEPTS USED:
+1. Nested for loops for rows and columns
+2. Loop iteration and counters
+3. Multiplication operator (*)
+4. Row-column relationship: value = i * j
+5. Formatted output using printf()
+6. Tab escape sequence (\t) and newline (\n)
+
+RESULT:
+The program displays a 6 × 6 multiplication table. Each cell contains the
+product of its row number and column number, from 1 through 6.

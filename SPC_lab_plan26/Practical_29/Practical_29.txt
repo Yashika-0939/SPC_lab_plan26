@@ -1,0 +1,21 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 29
+==========================================================
+
+AIM:
+Implement in C to store the information of five employees using both concepts:
+array of structure and array within structure.
+
+CONCEPTS USED:
+1. Structures and structure members
+2. Array of structures to represent employee records
+3. Array within a structure to store multiple monthly salaries
+4. Nested for loops
+5. Dot (.) operator for accessing members
+6. Input and output using scanf() and printf()
+
+RESULT:
+The intended exercise demonstrates employee records and a salary array within
+each record, followed by displaying the employee details and monthly salaries.
+Note: the supplied sample code declares e[1], so it processes one employee
+rather than five; change the array size and loop limit to 5 to meet the stated
+aim.

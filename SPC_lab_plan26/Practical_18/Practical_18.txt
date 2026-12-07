@@ -1,0 +1,21 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 18
+==========================================================
+
+AIM:
+Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even
+numbers till N, (c) use break/continue/goto in a loop.
+
+CONCEPTS USED:
+1. for loop and repeated iteration
+2. Fibonacci sequence and updating previous terms
+3. Even-number test using n % 2 == 0
+4. Accumulator for sum of even numbers
+5. break to terminate a loop
+6. continue to skip the current iteration
+7. goto and labeled statement
+8. Arithmetic, assignment and increment operators
+
+RESULT:
+Part (a) prints the requested Fibonacci terms. Part (b) calculates the sum of
+even integers up to N. Part (c) demonstrates how continue skips a value, break
+exits a loop, and goto transfers control to a label.

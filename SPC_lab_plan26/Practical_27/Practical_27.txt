@@ -1,0 +1,19 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 27
+==========================================================
+
+AIM:
+Create a program to add two distances in inch and feet using the concept of
+structures.
+
+CONCEPTS USED:
+1. Structures and structure variables
+2. Defining feet and inches members
+3. Accessing members using the dot (.) operator
+4. Addition of structure members
+5. while loop for unit conversion
+6. 12 inches = 1 foot
+
+RESULT:
+The program adds the feet and inches separately. Whenever the inches total is
+12 or more, it converts each group of 12 inches into one foot and displays the
+normalized sum.

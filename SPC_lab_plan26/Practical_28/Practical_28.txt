@@ -1,0 +1,18 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 28
+==========================================================
+
+AIM:
+Create a program to add two complex numbers using the concept of structures in
+C.
+
+CONCEPTS USED:
+1. Structures using struct
+2. Real and imaginary components
+3. Structure variables
+4. Dot (.) member access operator
+5. Addition of real parts and imaginary parts
+6. Formatted output of a complex number
+
+RESULT:
+The program adds the real components together and the imaginary components
+together, then displays the sum in the form a + bi.

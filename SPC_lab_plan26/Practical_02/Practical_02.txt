@@ -1,0 +1,19 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 2
+==========================================================
+
+AIM:
+Write a simple C program to print "Hello, C!" on the screen. Include comments,
+experiment with main() function and basic syntax. Compile and run the program.
+
+CONCEPTS USED:
+1. Basic structure of a C program
+2. main() function as the program entry point
+3. Comments: single-line (//) and their purpose
+4. printf() for displaying text
+5. Curly braces { }, statements and semicolons
+6. Escape sequence \n for a new line
+
+RESULT:
+The program compiles and displays “Hello, C!” along with the additional text.
+This confirms the basic syntax, main() function and output statements are
+working.

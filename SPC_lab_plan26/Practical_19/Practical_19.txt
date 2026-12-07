@@ -1,0 +1,19 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 19
+==========================================================
+
+AIM:
+Write a program to display prime numbers between intervals using a user-
+defined function.
+
+CONCEPTS USED:
+1. User-defined function is_prime()
+2. Function declaration, call and return value
+3. for loop to examine the interval
+4. Modulus (%) to test divisibility
+5. if statement and flag variable
+6. break when a divisor is found
+7. Prime-number rule: a prime is greater than 1 and has no divisors other than 1 and itself
+
+RESULT:
+The program checks each number in the given interval by calling is_prime(). It
+prints only numbers for which the function returns true (1).

@@ -1,0 +1,20 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 24
+==========================================================
+
+AIM:
+Create a program to multiply two matrices using multi-dimensional arrays.
+
+CONCEPTS USED:
+1. Two-dimensional arrays
+2. Rows and columns of matrices
+3. Nested for loops
+4. Matrix multiplication rule
+5. Compatibility condition: columns of first matrix must equal rows of second
+6. Array indexing
+7. Accumulation of products in each result cell
+
+RESULT:
+If the matrix dimensions are compatible, the program multiplies the matrices
+and displays the resultant matrix. If the first matrix’s column count does not
+match the second matrix’s row count, multiplication is reported as not
+possible.

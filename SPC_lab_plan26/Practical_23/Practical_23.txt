@@ -1,0 +1,19 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 23
+==========================================================
+
+AIM:
+Practice: when an array of integers is given, find all duplicates in the
+array.
+
+CONCEPTS USED:
+1. One-dimensional integer array
+2. Reading array size and elements
+3. Nested for loops for pairwise comparison
+4. Array indexing
+5. Flag variable to identify an earlier occurrence
+6. continue to skip repeated printing
+7. break to stop searching after a match
+
+RESULT:
+The program compares each element with the elements before and after it. Any
+value that occurs more than once is printed once as a duplicate.

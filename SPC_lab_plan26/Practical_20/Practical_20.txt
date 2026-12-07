@@ -1,0 +1,20 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 20
+==========================================================
+
+AIM:
+Write user-defined functions for (a) calculating factorial, (b) checking prime
+number, and (c) swapping two numbers.
+
+CONCEPTS USED:
+1. User-defined functions and function calls
+2. Parameters and return values
+3. for loop for factorial calculation
+4. Factorial accumulation using multiplication
+5. Prime checking using modulus and divisibility
+6. Temporary variable for swapping
+7. void function for an operation with no returned value
+
+RESULT:
+Part (a) returns and displays the factorial of the entered number. Part (b)
+reports whether the number is prime. Part (c) exchanges the two values using a
+temporary variable and displays them.

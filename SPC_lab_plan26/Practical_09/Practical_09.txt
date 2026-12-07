@@ -1,0 +1,20 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 9
+==========================================================
+
+AIM:
+Write a program to evaluate each of the following equations: (i) V = u + at.
+(ii) S = ut + 1/2(at)^2. (iii) T = 2a + √b + 9c. (iv) H = √(b² + p²).
+
+CONCEPTS USED:
+1. Arithmetic operators and mathematical expressions
+2. Variables and float data type
+3. User input using scanf()
+4. Output using printf()
+5. math.h header file
+6. sqrt() for square root and pow() for powers
+7. Expression evaluation and operator precedence
+
+RESULT:
+The program accepts the required values, evaluates the four expressions and
+prints V, S, T and H to two decimal places. The result depends on the values
+entered by the user.

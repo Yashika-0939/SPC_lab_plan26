@@ -1,0 +1,20 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 10
+==========================================================
+
+AIM:
+Create a program that calculates grades based on marks using if-else and else-
+if ladder. Implement a switch-case for displaying grade remarks.
+
+CONCEPTS USED:
+1. if, else-if ladder and else
+2. Relational and logical operators for range checking
+3. Grade assignment using a char variable
+4. switch-case selection
+5. break statement to prevent fall-through
+6. Input and output using scanf() and printf()
+7. Validation of marks from 0 to 100
+
+RESULT:
+The entered marks are checked against the defined ranges. The program displays
+the corresponding grade and switch-case remark; invalid marks are identified
+separately.

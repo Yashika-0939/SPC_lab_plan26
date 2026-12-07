@@ -1,0 +1,18 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 4
+==========================================================
+
+AIM:
+Write a C program to take user input of name, age, and marks in three
+subjects. Print the details in a formatted way.
+
+CONCEPTS USED:
+1. Variable declaration using int, float and char array
+2. Character arrays for storing a name
+3. Taking input using scanf()
+4. Displaying information using printf()
+5. Format specifiers: %s, %d and %f
+6. Newline character (\n) and decimal formatting
+
+RESULT:
+After the user enters the name, age and three subject marks, the program
+displays all details in a readable, formatted form.

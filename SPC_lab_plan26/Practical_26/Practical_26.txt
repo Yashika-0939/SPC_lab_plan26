@@ -1,0 +1,20 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 26
+==========================================================
+
+AIM:
+Implement a structure for student details. Store multiple students in an array
+and display their information.
+
+CONCEPTS USED:
+1. Structures using struct
+2. Defining members of a structure
+3. Array of structures
+4. Character arrays for student names
+5. Accessing members with the dot (.) operator
+6. for loops for input and display
+7. scanf() and printf()
+
+RESULT:
+The program stores details such as name, roll number, age and marks for
+multiple students in an array of structures, then displays each student’s
+information.

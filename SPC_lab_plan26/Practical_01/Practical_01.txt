@@ -1,0 +1,17 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 1
+==========================================================
+
+AIM:
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first
+"Hello, World!" program.
+
+CONCEPTS USED:
+1. C compiler (GCC) and MinGW installation
+2. Code::Blocks IDE setup and compiler configuration
+3. Console application project creation
+4. Writing, compiling, linking and executing a C program
+5. Basic program structure and printf()
+
+RESULT:
+The compiler and IDE are configured, and the first C program runs
+successfully. The output appears in the console, displaying the Hello message.

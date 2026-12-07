@@ -1,0 +1,19 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 3
+==========================================================
+
+AIM:
+Write a program using macros and preprocessor directives. Use #define to
+create constants and include stdio.h. Demonstrate the effect of comments in
+your code.
+
+CONCEPTS USED:
+1. Preprocessor directives: #include and #define
+2. Header file stdio.h
+3. Macros and symbolic constants
+4. Macro substitution before compilation
+5. Single-line and multi-line comments
+6. printf() and formatted output
+
+RESULT:
+The macro values are substituted in the output, such as the defined roll value
+and PI value. Statements inside comments are ignored by the compiler.

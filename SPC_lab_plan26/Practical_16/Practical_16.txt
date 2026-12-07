@@ -1,0 +1,20 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 16
+==========================================================
+
+AIM:
+Write a program to print the following patterns: (a) Right-angled triangle and
+(b) right-side triangle.
+
+CONCEPTS USED:
+1. Nested for loops
+2. Outer loop for controlling rows
+3. Inner loop for printing stars and spaces
+4. Loop conditions and iteration
+5. Increment operators i++ and j++
+6. printf() and newline character (\n)
+7. Spacing and alignment in pattern printing
+
+RESULT:
+The first part prints a left-aligned right-angled star triangle. The second
+part prints a right-aligned triangle by printing leading spaces before the
+stars.

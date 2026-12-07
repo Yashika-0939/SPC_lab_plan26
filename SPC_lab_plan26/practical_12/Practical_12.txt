@@ -1,0 +1,18 @@
+STRUCTURED PROGRAMMING CONCEPTS – PRACTICAL 12
+==========================================================
+
+AIM:
+Create a program to check a number is Armstrong or not using for loop.
+
+CONCEPTS USED:
+1. Armstrong number concept
+2. Loops for counting digits and processing each digit
+3. Modulus (%) to extract the last digit
+4. Integer division (/) to remove the last digit
+5. pow() from math.h to raise each digit to the digit count
+6. Accumulator variable and if-else comparison
+
+RESULT:
+Each digit is raised to the number of digits and the powers are added. If the
+sum equals the original number, it is reported as an Armstrong number;
+otherwise, it is not.
